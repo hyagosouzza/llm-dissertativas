@@ -1,0 +1,20 @@
+{
+  "avaliacoes": [
+    {
+      "id": "2.1",
+      "atendido": true,
+      "justificativa": "O candidato identificou corretamente a repactuação como instituto aplicável, indicou a data da convenção coletiva como data-base e detalhou a instrução processual exigindo requerimento, demonstração analítica, planilha de custos e juntada da convenção coletiva."
+    },
+    {
+      "id": "2.2",
+      "atendido": true,
+      "justificativa": "O candidato abordou corretamente a possibilidade de revisão contratual, a necessidade de comprovação do evento extraordinário (calamidade pública) e a demonstração do impacto econômico que inviabiliza a execução do contrato."
+    },
+    {
+      "id": "2.3",
+      "atendido": true,
+      "justificativa": "O candidato diferenciou corretamente as hipóteses, esclarecendo que a repactuação pode ser formalizada por apostila, enquanto a revisão contratual extraordinária exige a celebração de termo aditivo."
+    }
+  ],
+  "custo": 0.024342
+}

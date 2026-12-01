@@ -1,0 +1,37 @@
+questões: 14
+[resposta] d965091b380a678b53864906 custo=0.008779
+[resposta] 62d130b7cacdd56cc4bea35f custo=0.004861
+[resposta] 456f3f979cf4668fc4c7cc49 custo=0.022445
+Traceback (most recent call last):
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/benchmark_mini/run.py", line 211, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/benchmark_mini/run.py", line 202, in main
+    c2 = gerar_correcoes(cli, df)
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/benchmark_mini/run.py", line 158, in gerar_correcoes
+    dados, c = corrigir(cli, linha["statement"], criterios, linha["answer"], resposta)
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/benchmark_mini/run.py", line 114, in corrigir
+    resp = cli.chat.completions.create(
+        model=JUIZ,
+    ...<2 lines>...
+        temperature=0,
+    )
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/.venv/lib/python3.13/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/.venv/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1614, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/User/dev/corejur/llm-dissertativas/.venv/lib/python3.13/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 65536 tokens, but can only afford 39915. To increase, visit https://openrouter.ai/workspaces/default/keys/7a46b7cc182aaeff891b1a028208149894cf049ffb7c88f03e7961da92b8323f and adjust the key's total limit

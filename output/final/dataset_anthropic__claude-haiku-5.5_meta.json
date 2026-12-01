@@ -1,0 +1,7 @@
+{
+  "modelo": "anthropic/claude-haiku-5.5",
+  "prompt_version": "extracao_v1",
+  "linhas": 14,
+  "caches_ignorados": 0,
+  "gerado_em": "2026-11-25T09:21:18+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "modelo": "openai/gpt-5.6-luna",
+  "prompt_version": "extracao_v1",
+  "linhas": 14,
+  "caches_ignorados": 0,
+  "gerado_em": "2026-11-25T09:21:28+00:00"
+}

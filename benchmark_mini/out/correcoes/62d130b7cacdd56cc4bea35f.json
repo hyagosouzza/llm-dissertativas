@@ -1,0 +1,20 @@
+{
+  "avaliacoes": [
+    {
+      "id": "1",
+      "atendido": true,
+      "justificativa": "A resposta aborda corretamente a violação ao princípio da correlação entre acusação e sentença, a ausência de aditamento da denúncia (art. 384 do CPP) e formula o pedido de absolvição do acusado."
+    },
+    {
+      "id": "2",
+      "atendido": false,
+      "justificativa": "A resposta não sustenta a inaplicabilidade do art. 385 do CPP para requerer a absolvição do acusado em razão do pedido absolutório formulado pelo Ministério Público em alegações finais."
+    },
+    {
+      "id": "3",
+      "atendido": true,
+      "justificativa": "A resposta requer adequadamente a anulação do processo para o oferecimento de Acordo de Não Persecução Penal (ANPP)."
+    }
+  ],
+  "custo": 0.025902
+}

@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "modelo": "anthropic/claude-haiku-5.5",
+    "prompt_version": "extracao_v1",
+    "pdf_sha256s": [
+      "ad69aba194260ca1b0c53fa1095584d35cb2f2ae4b16fe4e5b2f5f0c2f55905b",
+      "367d756aa1e00ea7e42c07d61d28464ef3a9b8847bc8465d63e0352a06cdf665"
+    ],
+    "prova_sha256": "ad69aba194260ca1b0c53fa1095584d35cb2f2ae4b16fe4e5b2f5f0c2f55905b",
+    "pdf_paginas": [
+      8,
+      6
+    ],
+    "tentativas": 1,
+    "usage": {
+      "prompt_tokens": 43025,
+      "completion_tokens": 11369,
+      "cost": 0.009987
+    },
+    "gerado_em": "2026-11-25T09:10:30+00:00"
+  },
+  "resultado": {
+    "banca": "CEBRASPE",
+    "cargo": "Procurador do Município",
+    "ano": 2024,
+    "exam_edition": "Prefeitura Municipal de Camaçari - Edital 2023 - Cargo 33",
+    "num_questions": 3,
+    "secao_espelho_utilizada": "PREFEITURA MUNICIPAL DE CAMAÇARI - CARGO 33 - PROCURADOR DO MUNICÍPIO - Prova Discursiva P2 - Padrão de Resposta Definitivo (Questão 1, Questão 2 e Peça prática, aplicação 03/03/2024)",
+    "questoes": [
+      {
+        "question_num": 1,
+        "question_type": "questao",
+        "statement": "O tribunal de justiça de determinado estado da Federação julgou procedente pedido formulado em ação direta de inconstitucionalidade (ADI) para declarar inconstitucional determinada lei oriunda do município X. Inconformado com a decisão, o prefeito municipal, legitimado pela Constituição estadual para propor ADI no tribunal de justiça, interpôs recurso extraordinário dirigido ao Supremo Tribunal Federal (STF) para impugnar a decisão proferida na referida ADI, tendo sido a peça recursal assinada apenas pelo procurador-geral do município X. Considerando a situação hipotética apresentada e o entendimento jurisprudencial do STF, atenda ao que se pede a seguir. 1 Indique, com a devida fundamentação, o requisito para a interposição de recurso extraordinário pelo município X contra a decisão de mérito proferida em ADI julgada pelo tribunal de justiça; [valor: 8,00 pontos] 2 Discorra, de forma fundamentada, acerca da legitimidade recursal do procurador-geral do município X em relação à ADI julgada pelo tribunal de justiça. [valor: 8,65 pontos]",
+        "criteria": [
+          {
+            "id": "2.1",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não abordou o quesito ou o fez de forma totalmente equivocada. Conceito 1 – Abordou o quesito de forma incompleta ou apenas parcialmente correta. Conceito 2 – Abordou o quesito corretamente e de forma completa, respondendo que, no caso de ADI da competência de tribunal de justiça, somente se admite o RE quando o parâmetro de controle for norma da Constituição Federal de reprodução obrigatória pela Constituição estadual (art. 102, III, “a”, da CF).",
+            "pontos": null
+          },
+          {
+            "id": "2.2",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não abordou o quesito ou o fez de forma totalmente equivocada. Conceito 1 – Abordou o quesito de forma incompleta, apresentando apenas um dos seguintes aspectos: (i) que somente os legitimados para a propositura da ADI no tribunal de justiça podem interpor recurso contra a decisão proferida em ADI; (ii) que o procurador tem legitimidade para, em nome do legitimado ativo, interpor recurso contra julgado de tribunal de justiça em ADI (art. 103, § 3º); e (iii) que não há necessidade de que o legitimado ativo assine a peça recursal, bastando que o recurso extraordinário seja assinado pelo procurador. Conceito 2 – Abordou o quesito de forma incompleta, apresentando dois dos aspectos mencionados anteriormente. Conceito 3 – Abordou o quesito corretamente e de forma completa, apresentando os três aspectos mencionados anteriormente.",
+            "pontos": null
+          }
+        ],
+        "answer": "1 Segundo o Supremo Tribunal Federal (STF), a interposição de Recurso Extraordinário (RE) contra decisão de mérito proferida em ADI julgada por tribunal de justiça requer que o parâmetro de controle normativo local seja norma da Constituição Federal de reprodução obrigatória pela Constituição Estadual: [precedentes citados no padrão omitidos por extensão]. Para que seja admissível recurso extraordinário de ação direta de inconstitucionalidade processada em âmbito de tribunal local, é imprescindível que o parâmetro de controle normativo local corresponda à norma de repetição obrigatória da Constituição Federal. 2 Nas ações de controle concentrado de constitucionalidade, somente os legitimados para a propositura da ação de inconstitucionalidade estão aptos a recorrer. Segundo o atual entendimento do STF, o procurador tem legitimidade para, em nome do legitimado ativo, interpor recurso contra julgado de tribunal de justiça em ação direta de inconstitucionalidade em defesa do ato normativo municipal ou estadual, em simetria com a competência atribuída ao Advogado-Geral da União no art. 103, § 3º, da Constituição Federal. Conforme o STF, ainda que o legitimado e o procurador possam assinar o recurso extraordinário, cabe ao procurador formular o recurso, por se tratar de matéria unicamente jurídica e por lhe competir exercer a advocacia no sentido recursal. [precedentes citados no padrão omitidos por extensão]",
+        "answer_type": "espelho",
+        "subject": "Direito Constitucional",
+        "anulada": false,
+        "grupo_protecao": "grupo_questao_1",
+        "status": "ok"
+      },
+      {
+        "question_num": 2,
+        "question_type": "questao",
+        "statement": "Determinado município promoveu em julho de 2022, durante a vigência da Lei n.º 14.230/2021, que alterou a Lei n.º 8.429/1992, ação por improbidade administrativa, com base na Lei n.º 8.429/1992, contra o ex-prefeito, por atos a ele atribuídos, praticados na gestão que havia se encerrado em 2020. A ação baseou-se em atos omissivos do ex-prefeito decorrentes de culpa grave, os quais haviam levado o erário municipal a sofrer danos de R$ 200 mil. O processo ainda não foi transitado em julgado. Em sua defesa, o réu alegou que o município não teria legitimidade ativa para promover a ação, sob o argumento de que apenas o Ministério Público poderia fazê-lo, e que ele não poderia ser condenado por suposto ato de improbidade derivado de culpa grave, ainda que o ato tivesse precedido a entrada em vigor da Lei n.º 14.230/2021. Tendo como referência a situação hipotética apresentada, responda, de forma fundamentada, de acordo com o entendimento do Supremo Tribunal Federal acerca da matéria, aos questionamentos que se seguem. 1 Na vigência da Lei n.º 14.230/2021, o município tem legitimidade para promover ação por improbidade administrativa? [valor: 6,65 pontos] 2 Atos culposos praticados antes da vigência da Lei n.º 14.230/2021 podem gerar condenação por improbidade administrativa, após a entrada em vigor dessa lei? [valor: 10,00 pontos]",
+        "criteria": [
+          {
+            "id": "2.1",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não abordou o quesito ou o fez de forma totalmente incorreta. Conceito 1 – Respondeu que o município tinha legitimidade para a AIA, mas abordou corretamente apenas um dos seguintes aspectos: (i) alteração da Lei n.º 8.429/1992 para atribuir exclusivamente ao MP legitimidade para a AIA; (ii) julgamento de ADI pelo STF para declarar inconstitucionalidade dessa alteração; (iii) legitimidade concorrente do MP e da pessoa jurídica interessada; (iv) efeito retroativo (ex tunc) dessa declaração de inconstitucionalidade; (v) legitimidade disjuntiva do MP e da pessoa jurídica interessada; (vi) interesse da pessoa jurídica na defesa do próprio patrimônio; (vii) inconstitucionalidade da limitação de legitimidade da pessoa jurídica por violação do princípio de acesso à jurisdição. Conceito 2 – Respondeu que o município tinha legitimidade para a AIA, mas abordou corretamente apenas dois dos aspectos mencionados anteriormente. Conceito 3 – Respondeu que o município tinha legitimidade para a AIA, mas abordou corretamente apenas três dos aspectos mencionados anteriormente. Conceito 4 – Respondeu que o município tinha legitimidade para a AIA e abordou corretamente ao menos quatro aspectos mencionados anteriormente.",
+            "pontos": null
+          },
+          {
+            "id": "2.2",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não abordou o quesito ou o fez de forma totalmente incorreta. Conceito 1 – Mencionou corretamente a retroatividade da Lei n.º 14.230/2021 em relação a atos culposos, mas abordou apenas um dos seguintes aspectos: (i) julgamento pelo STF de tema de sua repercussão geral, em que se definiu que os atos de improbidade só podem ser dolosos após a Lei n.º 14.230/2021; (ii) insuficiência da culpa, mesmo na forma grave e mesmo se o ato houver causado dano ao erário; (iii) irretroatividade da Lei n.º 14.230/2021 apenas em caso de condenação transitada em julgado. Conceito 2 – Mencionou corretamente a retroatividade da Lei n.º 14.230/2021 em relação a atos culposos, mas abordou apenas dois dos aspectos indicados anteriormente. Conceito 3 – Mencionou corretamente a retroatividade da Lei n.º 14.230/2021 em relação a atos culposos e abordou os três aspectos indicados anteriormente.",
+            "pontos": null
+          }
+        ],
+        "answer": "1 A Lei n.º 14.230/2021 alterou profundamente a Lei n.º 8.429/1992 (Lei da Improbidade Administrativa – LIA). Entre as alterações, previu, na nova redação do art. 17, caput, que a ação por improbidade administrativa somente poderia ser proposta pelo Ministério Público (MP), e não mais pela pessoa jurídica interessada, como é o caso das pessoas jurídicas de direito público (União, estados e municípios). O Supremo Tribunal Federal (STF), porém, em agosto de 2022, julgou a Ação Direta de Inconstitucionalidade (ADI) 7.043/DF e declarou a inconstitucionalidade do art. 17, caput, definindo que as pessoas jurídicas interessadas mantêm legitimidade ativa para a ação, de forma concorrente com o MP. Como não houve modulação dos efeitos da decisão, ela produz efeitos retroativos (ex tunc) à entrada em vigor da norma. Portanto, o município tinha legitimidade para propor a ação. 2 Em 18/08/2022, o STF julgou o recurso extraordinário com agravo (ARE) 843.989/PR, no qual decidiu o Tema 1.199 de sua repercussão geral, acerca da retroatividade da Lei n.º 14.230/2021. Um dos pontos que o STF definiu nesse julgamento consiste na necessidade de que os atos de improbidade administrativa tenham o dolo como elemento subjetivo, a partir da vigência da Lei n.º 14.230/2021, mesmo que os atos sejam anteriores a ela. Não é possível apresentar a culpa como elemento subjetivo, mesmo que ela seja de natureza grave e mesmo em caso de ato que tenha causado prejuízo ao erário, tipificado no art. 10 da LIA. A Lei n.º 14.230/2021 somente não se aplicaria a atos de improbidade culposos que já fossem objeto de condenação transitada em julgado antes da entrada em vigor dessa Lei. Portanto, após a vigência da Lei n.º 14.230/2021, atos culposos que ainda não tenham sido objeto de condenação definitiva não mais se caracterizam como atos de improbidade.",
+        "answer_type": "espelho",
+        "subject": "Direito Administrativo",
+        "anulada": false,
+        "grupo_protecao": "grupo_questao_2",
+        "status": "ok"
+      },
+      {
+        "question_num": null,
+        "question_type": "peca_pratica",
+        "statement": "O município Alfa foi assolado por intensas chuvas, que provocaram o desabamento de diversas casas e a morte de, pelo menos, 12 pessoas. Em decorrência da catástrofe, cerca de 100 famílias estão desabrigadas, vivendo em alojamentos improvisados montados dentro de três escolas municipais. Em razão desse desastre climático, o governo federal anunciou um repasse de R$ 100 milhões para vários municípios da região afetada, dos quais cerca de R$ 12 milhões foram destinados ao município Alfa, com o objetivo de possibilitar a reconstrução de moradias e a realização de obras de contenção de encostas. Assim que o valor do crédito federal foi empenhado, a Receita Federal do Brasil (RFB) solicitou ao Ministério da Fazenda, com base no art. 185-A do Código Tributário Nacional (CTN), que a transferência feita ao município Alfa fosse bloqueada. Alegou o fisco federal que a câmara municipal de Alfa devia cerca de R$ 5 milhões em contribuições previdenciárias destinadas ao INSS, que haviam sido retidas, mas não repassadas aos cofres federais. Informou a RFB que esse valor já se encontrava devidamente inscrito em dívida ativa. Tendo acatado o argumento da RFB, o ministro da Fazenda emitiu um despacho no qual determinou que o valor em questão somente poderia ser levantado após o município Alfa regularizar a sua situação fiscal. Nesse contexto, o dispositivo final do referido despacho condicionou o levantamento da verba em tela à apresentação da respectiva certidão negativa de débitos federais, conforme previsto no art. 205 do CTN. No dia seguinte à publicação do ato em questão no Diário Oficial da União (DOU), o prefeito do município Alfa dirigiu-se à procuradoria municipal para saber se seria possível adotar alguma medida judicial urgente para suspender o despacho ministerial supracitado e garantir a liberação das verbas federais. Argumentou o prefeito que as famílias estavam em situação precária e sua permanência nas escolas municipais inviabilizaria a retomada do calendário escolar, já bastante prejudicado pela pandemia de covid-19. Além disso, alegou que, sem a realização de obras urgentes de contenção, haveria o risco de novos desabamentos. Mencionou o prefeito, por fim, a situação fiscal delicada do município diante da queda da arrecadação, o qual não dispunha de dinheiro em caixa para pagar o crédito tributário em discussão, tampouco de condições de oferecer qualquer tipo de garantia para tal crédito. Considerando a situação hipotética precedente, redija, na qualidade de procurador do município Alfa, a peça judicial cabível para dar solução ao caso. Analise toda a matéria pertinente, de mérito e de direito, com a devida fundamentação legal e jurisprudencial, não crie fatos novos e subscreva a peça tão somente com a expressão Procurador Municipal.",
+        "criteria": [
+          {
+            "id": "2.1",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não indicou que a medida judicial cabível é o mandado de segurança. Conceito 1 – Indicou corretamente que a medida judicial cabível é o mandado de segurança.",
+            "pontos": null
+          },
+          {
+            "id": "2.2",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não apresentou sua resposta na estrutura adequada de uma peça jurídica. Conceito 1 – Apresentou acertadamente apenas um dos elementos estruturais a seguir: (i) endereçamento correto; (ii) formatação compatível; (iii) pedido adequado; e (iv) pedido liminar, com argumentação jurídica dos seus requisitos. Conceito 2 – Apresentou acertadamente dois dos elementos estruturais mencionados anteriormente. Conceito 3 – Apresentou acertadamente três dos elementos estruturais mencionados anteriormente. Conceito 4 – Apresentou acertadamente os quatro elementos estruturais mencionados anteriormente.",
+            "pontos": null
+          },
+          {
+            "id": "2.3",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não abordou os requisitos legais e processuais para a medida proposta ou o fez de forma totalmente incorreta. Conceito 1 – Abordou corretamente apenas um dos seguintes aspectos: (i) cabimento do mandado de segurança e respectiva fundamentação jurídica; (ii) legitimidade ativa; (iii) legitimidade passiva; e (iv) tempestividade. Conceito 2 – Abordou corretamente dois dos aspectos mencionados anteriormente. Conceito 3 – Abordou corretamente três dos aspectos mencionados anteriormente. Conceito 4 – Acertou corretamente os quatro aspectos mencionados anteriormente e apresentou a devida fundamentação normativa.",
+            "pontos": null
+          },
+          {
+            "id": "2.4",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não mencionou o entendimento do STF quanto ao princípio da intranscendência ou o fez de forma totalmente equivocada. Conceito 1 – Mencionou o entendimento do STF quanto ao princípio da intranscendência, mas não abordou nenhum dos seguintes aspectos: (i) entendimento do STF acerca da autonomia financeira dos poderes; (ii) fato de que se trata de tese já julgada em sede de repercussão geral (matéria pacificada). Conceito 2 – Mencionou o entendimento do STF quanto ao princípio da intranscendência, mas abordou apenas um dos aspectos indicados anteriormente. Conceito 3 – Mencionou o entendimento do STF quanto ao princípio da intranscendência, abordando ambos os aspectos indicados anteriormente.",
+            "pontos": null
+          },
+          {
+            "id": "2.5",
+            "tipo": "pontuacao",
+            "descricao": "Conceito 0 – Não apresentou argumentação. Conceito 1 – Apresentou argumentação, porém sem fundamentação legal/jurisprudencial. Conceito 2 – Apresentou argumentação, porém com fundamentação legal/jurisprudencial insuficiente ou parcialmente inconsistente. Conceito 3 – Apresentou argumentação adequada, com fundamentação legal/jurisprudencial satisfatória e sem inconsistências técnicas.",
+            "pontos": null
+          }
+        ],
+        "answer": "A situação indica a necessidade de ajuizamento de medida judicial contra um ato concreto de um ministro de Estado. Nesse caso, a medida judicial mais adequada seria um mandado de segurança. Outras medidas processuais serão devidamente avaliadas, com a pontuação que for proporcional à correção ou à incorreção dos argumentos técnicos apresentados. Como se trata de mandado de segurança em face de ato de ministro de Estado, a competência para julgá-lo pertence ao Superior Tribunal de Justiça (STJ), na forma da alínea “b” do inciso I do art. 105 da Constituição Federal de 1988 (CF). A peça deverá ser estruturada da seguinte forma: 1) endereçamento correto; 2) formatação compatível; 3) pedido juridicamente adequado e satisfatório; e 4) pedido liminar, com argumentação jurídica dos seus requisitos (fumus boni iuris e periculum in mora). Haverá desconto de pontuação se o(a) candidato(a) solicitar provas incompatíveis com o rito processual do mandado de segurança, como a prova testemunhal, ou se pedir genericamente por todas as provas admitidas em direito, sem fazer a necessária ressalva quanto às limitações do procedimento em tela. A peça deverá conter, de forma clara, uma argumentação jurídica plausível que defenda que o ato atacado viola um direito líquido e certo do impetrante. Espera-se que o(a) candidato(a) apresente sua fundamentação com base na Lei n.º 12.016/2009 e no inciso LXIX do art. 5.º da CF. Além de justificar o cabimento da medida (violação a direito líquido e certo), espera-se que a peça fundamente juridicamente os requisitos processuais para o seu conhecimento, tais como: 1) legitimidade ativa; 2) legitimidade passiva; e 3) tempestividade. Como o prefeito procurou a procuradoria no dia seguinte à publicação no DOU, a impetração seria tempestiva. A legitimidade passiva do ministro da Fazenda decorre do fato de ele ser a autoridade responsável pela emissão do ato impugnado. Deve o(a) candidato(a) distinguir claramente quem é a autoridade coatora, sem confundi-la com a União ou com o fisco. Quanto à legitimidade ativa, o município Alfa é o titular do direito líquido e certo violado, não havendo qualquer vedação a que o mandamus seja impetrado por pessoa jurídica ou por ente federativo. O(A) candidato(a) não deve confundir a legitimidade do município com a do prefeito, que é apenas o representante do município, e não o titular do direito violado. Além disso, espera-se que o(a) candidato(a) aborde e explique os precedentes do STF no recurso extraordinário 770.149-RG e na ação direta de inconstitucionalidade 2.238 (na parte da autonomia financeira dos Poderes). Não é necessário que a resposta cite numericamente os referidos precedentes. Contudo, espera-se que o(a) candidato(a) saiba explicar e aplicar adequadamente as teses jurídicas neles contidas. É essencial que o(a) candidato(a) indique, ainda, que se trata de matéria já julgada em sede de repercussão geral, ou que indique, ao menos, que se trata de tese já pacificada no âmbito do STF. É importante que o(a) candidato(a) saliente a existência de autonomia financeira dos Poderes Legislativo, Judiciário e Executivo, salientando que o Poder Executivo não poderia ser responsabilizado pela mora tributária do Legislativo municipal.",
+        "answer_type": "espelho",
+        "subject": "Direito Processual Civil",
+        "anulada": false,
+        "grupo_protecao": "grupo_peca_pratica",
+        "status": "ok"
+      }
+    ]
+  }
+}

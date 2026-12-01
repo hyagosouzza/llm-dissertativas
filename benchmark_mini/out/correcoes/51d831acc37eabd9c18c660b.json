@@ -1,0 +1,55 @@
+{
+  "avaliacoes": [
+    {
+      "id": "2.1",
+      "atendido": true,
+      "justificativa": "O candidato apresentou corretamente o endereçamento ao juízo e o número do processo."
+    },
+    {
+      "id": "2.2",
+      "atendido": true,
+      "justificativa": "O candidato identificou a peça como contestação e apresentou a devida fundamentação legal no art. 335 do CPC."
+    },
+    {
+      "id": "2.3",
+      "atendido": true,
+      "justificativa": "O candidato apresentou a qualificação completa e correta das partes, Município de Porto Velho e José dos Santos."
+    },
+    {
+      "id": "2.4",
+      "atendido": false,
+      "justificativa": "O candidato não suscitou a preliminar de incompetência absoluta do juízo sucessório."
+    },
+    {
+      "id": "2.5",
+      "atendido": false,
+      "justificativa": "O candidato não suscitou a preliminar de ilegitimidade ativa da parte autora."
+    },
+    {
+      "id": "2.6",
+      "atendido": true,
+      "justificativa": "O candidato não apresentou preliminar de ilegitimidade passiva do município, cumprindo o critério de não incorrer nessa falha."
+    },
+    {
+      "id": "2.7",
+      "atendido": true,
+      "justificativa": "O candidato alegou corretamente a prescrição da ação, abordando o prazo de cinco anos, o termo inicial na abertura da sucessão e a consolidação em favor do poder público."
+    },
+    {
+      "id": "2.8",
+      "atendido": true,
+      "justificativa": "O candidato abordou a consolidação definitiva da propriedade após cinco anos da abertura da sucessão e a impossibilidade de reivindicação pelos herdeiros, cumprindo parcialmente os aspectos exigidos."
+    },
+    {
+      "id": "2.9",
+      "atendido": true,
+      "justificativa": "O candidato formulou os pedidos de reconhecimento da prescrição, improcedência da demanda e condenação em custas e honorários, embora tenha omitido os pedidos de incompetência e ilegitimidade ativa."
+    },
+    {
+      "id": "2.10",
+      "atendido": true,
+      "justificativa": "O candidato realizou o fechamento completo da peça, contendo local, data e assinatura."
+    }
+  ],
+  "custo": 0.042866
+}

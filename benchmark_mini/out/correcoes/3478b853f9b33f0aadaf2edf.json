@@ -1,0 +1,65 @@
+{
+  "avaliacoes": [
+    {
+      "id": "1",
+      "atendido": false,
+      "justificativa": "O endereçamento foi feito ao Corregedor-Geral da Justiça, sendo incompatível com o Recurso em Sentido Estrito exigido pelo espelho, que deveria ser dirigido ao juízo a quo."
+    },
+    {
+      "id": "2",
+      "atendido": false,
+      "justificativa": "A candidata não formulou pedido de juízo de retratação, requisito próprio do Recurso em Sentido Estrito."
+    },
+    {
+      "id": "3",
+      "atendido": false,
+      "justificativa": "A candidata não seguiu a estrutura de interposição e razões recursais própria do Recurso em Sentido Estrito, pois redigiu uma Correição Parcial."
+    },
+    {
+      "id": "4",
+      "atendido": false,
+      "justificativa": "A resposta não apresenta tópico ou menção ao prequestionamento da matéria."
+    },
+    {
+      "id": "5",
+      "atendido": false,
+      "justificativa": "Os pedidos formulados são próprios de correição parcial e não contemplam os requerimentos específicos do Recurso em Sentido Estrito, como o juízo de retratação e o provimento do recurso."
+    },
+    {
+      "id": "6",
+      "atendido": true,
+      "justificativa": "A candidata fundamentou corretamente que a assistência jurídica à ofendida decorre da Lei Maria da Penha (art. 27) e não se confunde com a assistência à acusação facultativa do CPP."
+    },
+    {
+      "id": "7",
+      "atendido": true,
+      "justificativa": "A resposta abordou expressamente a afronta ao direito de acesso à justiça e à proteção judicial da mulher vítima de violência em todas as etapas do processo."
+    },
+    {
+      "id": "8",
+      "atendido": false,
+      "justificativa": "Embora a candidata tenha abordado a ausência de prejuízo com base nos arts. 563 e 566 do CPP, não mencionou a violação ao princípio da imparcialidade exigida pelo critério."
+    },
+    {
+      "id": "9",
+      "atendido": true,
+      "justificativa": "A candidata argumentou adequadamente que a anulação e a determinação de nova oitiva geram revitimização e expõem a ofendida a nova violência."
+    },
+    {
+      "id": "10",
+      "atendido": true,
+      "justificativa": "A resposta destacou que a tutela dos direitos da mulher em situação de violência doméstica é expressamente atribuída ao Estado, demonstrando o compromisso estatal de proteção."
+    },
+    {
+      "id": "11",
+      "atendido": false,
+      "justificativa": "A candidata não mencionou que a atuação do Poder Judiciário na prestação jurisdicional deve ser norteada pela perspectiva de gênero."
+    },
+    {
+      "id": "12",
+      "atendido": true,
+      "justificativa": "A candidata requereu a anulação da decisão que invalidou os depoimentos e o reconhecimento da capacidade de atuação da Defensoria na defesa da vítima independentemente de habilitação como assistente de acusação."
+    }
+  ],
+  "custo": 0.048334
+}

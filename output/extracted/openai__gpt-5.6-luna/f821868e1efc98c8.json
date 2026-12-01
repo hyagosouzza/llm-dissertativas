@@ -1,0 +1,265 @@
+{
+  "meta": {
+    "modelo": "openai/gpt-5.6-luna",
+    "prompt_version": "extracao_v1",
+    "pdf_sha256s": [
+      "26fafe0977c38ecb088b6be1a8ad0ce0ed2f1b5be08c0efc1158b4d7728fa90f",
+      "a34161cd5d49dee1749149e060ca174c3bc6aa2bcfb634badcb92f9a5021a08b"
+    ],
+    "prova_sha256": "26fafe0977c38ecb088b6be1a8ad0ce0ed2f1b5be08c0efc1158b4d7728fa90f",
+    "pdf_paginas": [
+      4,
+      4
+    ],
+    "tentativas": 2,
+    "usage": {
+      "prompt_tokens": 30898,
+      "completion_tokens": 16437,
+      "cost": 0.02429346
+    },
+    "gerado_em": "2026-11-25T09:19:08+00:00"
+  },
+  "resultado": {
+    "banca": "FGV Conhecimentos",
+    "cargo": "Defensoria Pública do Estado do Rio de Janeiro – Classe Inicial da Carreira",
+    "ano": 2021,
+    "exam_edition": "XXVII Concurso para a Classe Inicial da Carreira da Defensoria Pública do Estado do Rio de Janeiro – Prova Escrita Específica – Banca II",
+    "num_questions": 5,
+    "secao_espelho_utilizada": "PADRÃO DE RESPOSTA - BANCA II",
+    "questoes": [
+      {
+        "question_num": null,
+        "question_type": "peca_pratica",
+        "statement": "FELIPE foi denunciado pelo Ministério Público pela prática dos crimes de ameaça e vias de fato, previstos nos artigos 140 do Código Penal e art. 21 do Decreto-Lei 3688/41 n/f da Lei 11.340/06, em razão de, no dia 04 de junho de 2021, ter agredido sua esposa MARIA com um soco no rosto, além de prometer matá-la caso se negasse a cozinhar para ele. Em razão da vítima residir em outra Comarca, o Juízo do Juizado de Violência Doméstica e Familiar Adjunto Criminal da Comarca de Nova Iguaçu determinou sua oitiva por carta precatória. Expedida a carta precatória, distribuída para o 4º Juizado de Violência Doméstica – Fórum da Comarca da Capital, a vítima prestou seu depoimento, em 01/07/2021, tendo a Defensora Pública que atuou em seu favor formulado perguntas. A referida carta precatória foi devolvida e ao verificar que a Defensora Pública que atuou na defesa da mulher fez perguntas por ocasião da sua oitiva, o Juízo deprecante anulou o depoimento da vítima, determinando a expedição de nova carta precatória para oitiva. Como fundamento para a anulação do depoimento da vítima, o Juízo deprecante afirmou que o depoimento era nulo, em razão da ausência de habilitação como assistente de acusação pela Defensora Pública que acompanhou a vítima, a qual não possuía capacidade postulatória necessária, não apenas para sentar-se à mesa de audiências, como também para fazer perguntas à vítima, as quais macularam o ato de nulidade insanável. Por consequência, o Juízo declarou a nulidade do depoimento da vítima e determinou a expedição de nova carta precatória para sua oitiva, vedando a prática de atos processuais por quem não for parte legítima. Distribuída nova carta precatória para a oitiva da vítima, em 15/07/2021, realizou-se nova audiência e dada a palavra à defesa da vítima, esta consignou em ata que manteria a postura de fazer as indagações cabíveis, a fim de garantir à mulher sua defesa. Com o retorno da carta precatória, ao verificar que a defesa da mulher fez perguntas na audiência do dia 15/07/2021, o juízo deprecante, em 20/07/2021, novamente anulou o depoimento da vítima, alegando vício insanável por ocasião da oitiva da vítima no juízo deprecado, eis que a Defensora que presta assistência à vítima formulou perguntas durante a instrução sem se habilitar como assistente de acusação, violando o devido processo penal. Argumentou que o direito à assistência judiciária garantido pela Lei Maria da Penha não é suficiente para conceder capacidade postulatória a quem não é parte no processo. Asseverou, ainda, que a decisão sobre a admissibilidade de partes processuais é da competência do Magistrado que depreca o cumprimento do ato, motivo pelo qual deve o magistrado que cumpre o ato zelar para que tão somente os sujeitos processuais com legitimidade venham a participar. Ato contínuo, antes da expedição da nova carta precatória, o Juízo deprecante determinou a abertura de vista à Defensoria Pública com atribuição para a defesa da vítima da Comarca de Nova Iguaçu para que diga se pretende se habilitar nos autos como assistente de acusação. Os autos foram recebidos pelo(a) Defensor(a) Público(a) no dia 09/08/21 (2ª feira). Na qualidade de Defensor(a) Público(a), ao tomar ciência da referida decisão, REDIJA A PEÇA cabível, desenvolvendo todas teses jurídicas penais e processuais atinentes ao caso, dispensando o relato dos fatos.",
+        "criteria": [
+          {
+            "id": "1",
+            "tipo": "pontuacao",
+            "descricao": "Peça: Recurso em Sentido Estrito (artigo 581, XIII, CPP)",
+            "pontos": null
+          },
+          {
+            "id": "2",
+            "tipo": "pontuacao",
+            "descricao": "Forma: Endereçamento; Juízo de retratação (RESE é recurso com caráter misto, pois permite que o juiz a quo possa reexaminar sua própria decisão e, caso não a reforme, o recurso é remetido para o tribunal ad quem); Ordem sucessiva de abordagem dos temas; Prequestionamento; Pedido",
+            "pontos": null
+          },
+          {
+            "id": "3",
+            "tipo": "pontuacao",
+            "descricao": "Atuação da defesa da vítima tem natureza jurídica de assistência judiciária especial obrigatória, independe, portanto, de autorização judicial e de prévia manifestação favorável do MP (art. 27 da Lei 11.340/06) e não se confunde com a figura do assistente de acusação (art. 268 a 273 do CPP);",
+            "pontos": null
+          },
+          {
+            "id": "4",
+            "tipo": "pontuacao",
+            "descricao": "Direito de acesso à justiça das mulheres vítimas de violência em todas as etapas do processo;",
+            "pontos": null
+          },
+          {
+            "id": "5",
+            "tipo": "pontuacao",
+            "descricao": "Nulidade da decisão por ausência de prejuízo, cf. arts. 563 e 566 do CPP e violação do princípio da imparcialidade;",
+            "pontos": null
+          },
+          {
+            "id": "6",
+            "tipo": "pontuacao",
+            "descricao": "Proibição de revitimização (§1º, inc. III, do art. 10-A da Lei 11.340/06);",
+            "pontos": null
+          },
+          {
+            "id": "7",
+            "tipo": "pontuacao",
+            "descricao": "Compromisso estatal de proteção e preservação dos direitos das mulheres;",
+            "pontos": null
+          },
+          {
+            "id": "8",
+            "tipo": "pontuacao",
+            "descricao": "Atuação do Poder Judiciário na prestação jurisdicional deve ser norteada pela perspectiva de gênero.",
+            "pontos": null
+          },
+          {
+            "id": "9",
+            "tipo": "pontuacao",
+            "descricao": "Pretensão recursal: anular /reformar a decisão do juízo de piso, admitindo o depoimento prestado pela vítima e a participação da Defensoria Pública no processo, no papel de defesa da vítima, independentemente de habilitação como assistente de acusação.",
+            "pontos": null
+          }
+        ],
+        "answer": "Deve ser interposto Recurso em Sentido Estrito, com fundamento no artigo 581, XIII, do CPP, contendo endereçamento, pedido de juízo de retratação, exposição sucessiva das teses, prequestionamento e pedido. A atuação da defesa da vítima possui natureza jurídica de assistência judiciária especial obrigatória, nos termos do artigo 27 da Lei 11.340/06, independe de autorização judicial e de prévia manifestação favorável do Ministério Público e não se confunde com a assistência de acusação prevista nos artigos 268 a 273 do CPP. Deve ser assegurado o direito de acesso à justiça das mulheres vítimas de violência em todas as etapas do processo. A decisão deve ser anulada por ausência de prejuízo, conforme os artigos 563 e 566 do CPP, e por violação ao princípio da imparcialidade. A renovação da oitiva também viola a proibição de revitimização prevista no §1º, inciso III, do artigo 10-A da Lei 11.340/06. O Estado tem compromisso de proteção e preservação dos direitos das mulheres, e a atuação do Poder Judiciário deve ser orientada pela perspectiva de gênero. Ao final, deve ser requerida a anulação ou reforma da decisão, admitindo-se o depoimento prestado pela vítima e a participação da Defensoria Pública, como defesa da vítima, independentemente de habilitação como assistente de acusação.",
+        "answer_type": "gerada",
+        "subject": "Direito Processual Penal",
+        "anulada": false,
+        "grupo_protecao": "questao_01",
+        "status": "ok"
+      },
+      {
+        "question_num": 2,
+        "question_type": "questao",
+        "statement": "Quando tinha 13 anos, Caio praticou ato infracional análogo ao crime de furto. Regularmente processado, foi-lhe aplicada medida de prestação de serviço à comunidade (PSC), cujo cumprimento nunca se iniciou. Ao completar 16 anos, Caio foi processado por uso de entorpecente, tendo, ao final do procedimento, sido aplicada medida de liberdade assistida (LA). A Vara da Infância e Juventude promoveu a unificação das medidas socioeducativas em meio aberto e encaminhou Caio ao Centro de Referência Especializado e Assistência Social (CREAS) para cumprimento da LA e da PSC (decisão 1). Um mês depois chegou a notícia, por meio de ofício subscrito pela direção do equipamento, de que o adolescente não havia iniciado o cumprimento das medidas. Foi então designada audiência especial, ocasião em que Caio confirmou não ter ido ao CREAS porque não estava com vontade. Em vista do descumprimento das medidas em meio aberto, foi aplicada ao adolescente a medida de internação-sanção pelo prazo de 03 meses nos termos do art. 122, III, da Lei 8.069/90 (decisão 2). Após o cumprimento desta medida, Caio, ainda com 16 anos, praticou ato infracional análogo ao crime de roubo simples, tendo-lhe sido aplicada medida de internação em razão desse novo ato (decisão 3). Passados um ano e seis meses do cumprimento desta medida, já na terceira reavaliação, a equipe técnica sugeriu para Caio a substituição da internação para a liberdade assistida. Não obstante, a internação foi mantida ao fundamento de que o tempo do cumprimento da medida deveria ser maior, à luz do princípio da proporcionalidade em relação à gravidade do ato infracional (decisão 4). Revoltado com a situação, Caio ateou fogo em um colchão. Foi processado por ato infracional análogo ao crime de incêndio. Novos relatórios foram anexados e, apesar desse evento, a medida de internação foi substituída pela liberdade assistida, considerando o atingimento das metas do Plano Individual de Atendimento (PIA) e a reparação dos danos causados pelo fogo. Enquanto cumpria regularmente a LA, Caio foi julgado pelo ato infracional análogo ao crime de incêndio, sendo aplicada a medida de internação. Recebida a nova guia, as medidas de Caio foram unificadas na internação, com a expedição de mandado de busca e apreensão (MBA) para início de seu cumprimento (decisão 5). Ao ser informado por vizinhos de que policiais civis estiveram em sua residência, Caio procura a Defensoria Pública, que nunca havia atuado anteriormente na sua defesa. Na qualidade de Defensor(a) Público(a), analise as cinco decisões acima enumeradas, de forma justificada e objetiva.",
+        "criteria": [
+          {
+            "id": "1.1",
+            "tipo": "pontuacao",
+            "descricao": "Prestação de Serviço à Comunidade (PSC): Prescrição; Não cabimento a menor de 14 anos- vedação de qualquer trabalho ao menor de 16 anos, salvo na condição de aprendiz a partir de 14 anos; Perda do caráter pedagógico ante o decurso do tempo desde à data do ato infracional. Violação aos princípios da intervenção precoce, necessidade e atualidade, cf. Art. 100, caput e §único, incisos VI e VIII do ECA.",
+            "pontos": null
+          },
+          {
+            "id": "1.2",
+            "tipo": "pontuacao",
+            "descricao": "Liberdade Assistida (LA): Não cabimento, ante o princípio previsto no art. 35, I, do SINASE (Lei 12.594/12). Prazo mínimo de duração da LA é de 6 meses, ao passo que as medidas aplicadas ao adulto não ultrapassariam o prazo máximo de 5 meses (§3º do art. 28 da Lei 11.343/06).",
+            "pontos": null
+          },
+          {
+            "id": "2",
+            "tipo": "pontuacao",
+            "descricao": "Não houve descumprimento reiterado (art. 122, III, do ECA), nem tampouco o ofício subscrito pela direção substitui o parecer técnico a que faz menção o art. 43, § 4º, I da Lei 12.594/12.",
+            "pontos": null
+          },
+          {
+            "id": "3",
+            "tipo": "pontuacao",
+            "descricao": "Preenchimento dos requisitos legais (art. 122 da Lei 8.069/90).",
+            "pontos": null
+          },
+          {
+            "id": "4",
+            "tipo": "pontuacao",
+            "descricao": "Violação do princípio da brevidade da medida de internação (art. 121 do ECA c/c art. 35, V, da Lei 12.594/12 c/c art. 227, §3º, inciso V da CRFB/88) e da regra do art. 42, parágrafo 2º. da Lei 12.594/12.",
+            "pontos": null
+          },
+          {
+            "id": "5",
+            "tipo": "pontuacao",
+            "descricao": "Violação da regra do artigo 45, par. 2º da Lei 12.594.",
+            "pontos": null
+          }
+        ],
+        "answer": "A decisão 1 é incorreta. Quanto à PSC, há prescrição; a medida não cabia a menor de 14 anos, sendo vedado qualquer trabalho ao menor de 16 anos, salvo na condição de aprendiz a partir de 14 anos; além disso, perdeu o caráter pedagógico pelo decurso do tempo, em violação aos princípios da intervenção precoce, necessidade e atualidade, conforme o artigo 100, caput e parágrafo único, incisos VI e VIII, do ECA. A LA também não cabia, diante do princípio previsto no artigo 35, I, do SINASE, pois seu prazo mínimo é de seis meses, enquanto as medidas aplicadas ao adulto não ultrapassariam o prazo máximo de cinco meses, conforme o §3º do artigo 28 da Lei 11.343/06. A decisão 2 é incorreta, pois não houve descumprimento reiterado, exigido pelo artigo 122, III, do ECA, e o ofício da direção não substitui o parecer técnico previsto no artigo 43, §4º, I, da Lei 12.594/12. A decisão 3 é correta, pois foram preenchidos os requisitos legais do artigo 122 do ECA. A decisão 4 é incorreta, por violar o princípio da brevidade da medida de internação, previsto no artigo 121 do ECA, no artigo 35, V, da Lei 12.594/12 e no artigo 227, §3º, V, da Constituição da República, além da regra do artigo 42, §2º, da Lei 12.594/12. A decisão 5 é incorreta, por violar a regra do artigo 45, §2º, da Lei 12.594/12.",
+        "answer_type": "gerada",
+        "subject": "Direito da Criança e do Adolescente",
+        "anulada": false,
+        "grupo_protecao": "questao_02",
+        "status": "ok"
+      },
+      {
+        "question_num": 3,
+        "question_type": "questao",
+        "statement": "Bruno, 20 anos de idade, foi preso em flagrante em 19/06/2020 pela suposta prática de crime de homicídio tentado contra seu irmão, Bento, ambos residentes na casa de sua mãe, Valquíria. De acordo com a denúncia, recebida em 25/06/2020, o réu desferiu um golpe de faca de cozinha no braço de seu irmão, após discussão familiar. Vizinhos que ouviram a discussão chamaram a polícia que efetuou a prisão do réu, enquanto a vítima era levada por familiares para o hospital, onde recebeu os cuidados necessários e foi liberada logo após, ante a pouca gravidade do ferimento. Denunciado como incurso no art. 121, §2º, inciso II, na forma do art. 14, inciso II, todos do Código Penal, foi o réu pronunciado na forma da denúncia em 20/10/2020. Realizada sessão plenária no dia 24/03/2021, ocasião em que Bento foi ouvido na qualidade de vítima e relatou que tudo não passou de um mal entendido. Disse que sequer compareceu à delegacia para prestar depoimento e que nunca fora ouvido anteriormente. Afirmou, também, que já fez as pazes com seu irmão e que inclusive o visita regularmente no presídio. Bruno, em seu interrogatório, afirmou que usou a faca de cozinha para se defender, eis que seu irmão estava muito exaltado, o xingando e provocando, dizendo que era um imprestável, fraco e uma vergonha para a família. Disse que acreditava que seu irmão partiria pra cima dele, considerando que Bento é de estatura física muito maior. Realizados os debates, na qual a defesa sustentou como tese principal a legítima defesa e subsidiariamente a desclassificação da conduta para o crime de lesão corporal, o Conselho de Sentença respondeu, por maioria, afirmativamente aos quesitos de materialidade e autoria delitivas, e, logo em seguida, respondeu negativamente ao quesito correspondente ao dolo de matar do réu. Diante disso, o Juiz-presidente considerou desclassificada a conduta perpetrada, interrompeu a votação e condenou Bruno a pena de 1 ano de detenção pela prática do delito previsto no art. 129, § 9º do Código Penal, em regime inicial aberto. Em sua dosimetria, majorou a pena base acima do mínimo legal haja vista os maus antecedentes de Bruno, eis que responde a processo criminal anterior, suspenso nos termos do art. 89 da Lei nº 9.099/95. Determinou, ainda, a soltura do réu, considerando o regime inicial de cumprimento de pena determinado. Aponte os fundamentos jurídicos que podem ser usados na defesa de Bruno em eventual recurso a ser interposto em seu favor. NÃO REDIGIR PEÇA!",
+        "criteria": [
+          {
+            "id": "a",
+            "tipo": "pontuacao",
+            "descricao": "Nulidade da sessão plenária por ausência do quesito genérico “o jurado absolve o réu”. Plenitude de defesa. Exposição de tese defensiva que buscava a absolvição em plenário. Precedente do STJ: 1.736.439 (Rel. Min Sebastião Reis Jr.) – quesito obrigatório deve anteceder o quesito de desclassificação.",
+            "pontos": null
+          },
+          {
+            "id": "b",
+            "tipo": "pontuacao",
+            "descricao": "Decadência do direito de representação. Vítima afirma que não compareceu a delegacia, não tendo oferecido a devida representação. Art. 129, § 9º - lesão leve. Ação Penal Pública Condicionada a representação quando a vítima é do sexo masculino. Interpretação em sentido contrário da Súmula 542 do STF. Especial proteção a vítima mulher.",
+            "pontos": null
+          },
+          {
+            "id": "c.1",
+            "tipo": "pontuacao",
+            "descricao": "Ações penais em curso não se mostram aptas a majoração da pena-base. Súmula 444 do STJ.",
+            "pontos": null
+          },
+          {
+            "id": "c.2",
+            "tipo": "pontuacao",
+            "descricao": "Redução da pena em razão da aplicação do art. 129, § 4º do CP. Privilégio. Crime praticado sob domínio de violenta emoção, logo em seguida a injusta provocação da vítima.",
+            "pontos": null
+          },
+          {
+            "id": "c.3",
+            "tipo": "pontuacao",
+            "descricao": "Redução da pena em razão do acusado ser menor de 21 anos (art. 65, I do CP).",
+            "pontos": null
+          },
+          {
+            "id": "d",
+            "tipo": "pontuacao",
+            "descricao": "Suspensão condicional da pena.",
+            "pontos": null
+          },
+          {
+            "id": "e",
+            "tipo": "pontuacao",
+            "descricao": "Extinção da punibilidade em razão do cumprimento integral da pena aplicada, após a redução da pena na forma como mencionado acima.",
+            "pontos": null
+          }
+        ],
+        "answer": "Em eventual recurso, deve ser alegada a nulidade da sessão plenária pela ausência do quesito genérico “o jurado absolve o réu”, em razão da plenitude de defesa e da exposição, em plenário, de tese defensiva que buscava a absolvição. O quesito obrigatório deveria anteceder o quesito de desclassificação, conforme o precedente do STJ 1.736.439, Rel. Min. Sebastião Reis Jr. Também deve ser alegada a decadência do direito de representação. A vítima afirmou que não compareceu à delegacia nem ofereceu representação. Tratando-se de lesão leve prevista no artigo 129, §9º, do Código Penal, a ação penal é pública condicionada à representação quando a vítima é do sexo masculino, em interpretação em sentido contrário da Súmula 542 do STF, que confere especial proteção à vítima mulher. Na dosimetria, ações penais em curso não podem majorar a pena-base, conforme a Súmula 444 do STJ. Deve ser requerida a redução da pena pela aplicação do artigo 129, §4º, do Código Penal, pois o crime foi praticado sob domínio de violenta emoção, logo em seguida a injusta provocação da vítima, bem como a redução decorrente de o acusado ser menor de 21 anos, nos termos do artigo 65, I, do Código Penal. Deve ser requerida a suspensão condicional da pena e, após a redução, a extinção da punibilidade pelo cumprimento integral da pena aplicada.",
+        "answer_type": "gerada",
+        "subject": "Direito Penal e Direito Processual Penal",
+        "anulada": false,
+        "grupo_protecao": "questao_03",
+        "status": "ok"
+      },
+      {
+        "question_num": 4,
+        "question_type": "questao",
+        "statement": "No dia 15 de janeiro de 2020, LEONEL estava jogando futebol no clube com amigos quando começa a passar mal e é levado à enfermaria do clube, sendo atendido pelo médico ortopedista Dr. SILVA, o qual diagnostica uma obstrução das vias respiratórias causada por reação alérgica. Dr. SILVA administra um medicamento e, não obtendo resultado, submete LEONEL a uma cirurgia de emergência na própria enfermaria para desobstruir as vias respiratórias, sem o auxílio de enfermeiras ou outros médicos. Logo após o término do procedimento, aparentemente bem-sucedido, LEONEL desenvolve febre, dores pelo corpo, vindo a falecer. O laudo inicial do Instituto Médico Legal (IML) atesta que a causa da morte fora a imperícia do médico na execução da cirurgia, consubstanciada na submissão de LEONEL a um procedimento desnecessário e não indicado como pertinente pela literatura médica. Encerrado o inquérito policial, o Promotor de Justiça oferece denúncia em face de Dr. SILVA, imputando-lhe a conduta de “submeter LEONEL a um procedimento cirúrgico arriscado e desnecessário, o que caracteriza um comportamento imperito, reconhecidamente contrário a lex artis”, capitulando a conduta como sendo aquela prevista no crime do art. 121, § 3º, do Código Penal, com a causa de aumento do artigo 121, §4º, do Código Penal. O feito transcorre regularmente sendo ouvidas testemunhas, renovado o laudo pericial e realizado o interrogatório do acusado. Ocorre que esse novo laudo, elaborado por dois médicos legistas do IML, constata que não houve conduta imperita da parte de Dr. SILVA na submissão do procedimento cirúrgico – o qual, aliás, foi determinante para que ele não morresse em razão da reação alérgica – mas sim que a verdadeira causa da morte fora o esquecimento de chumaços de gaze dentro do corpo de LEONEL pelo médico, caracterizando uma negligência na execução da cirurgia. Apresentadas as alegações finais, o advogado sustenta a nulidade do processo em razão da não apresentação de proposta de Acordo de Não Persecução Penal e, no mérito, requer a absolvição do acusado. O Promotor de Justiça requer a absolvição do acusado. Contudo, diante do conjunto de elementos probatórios, a Juíza decide condenar Dr. SILVA por homicídio culposo, na forma do art. 121, §3º, com o aumento de pena do §4º, por conduta negligente, consubstanciada no esquecimento dos chumaços de gaze dentro do corpo de LEONEL, elaborando uma sentença minuciosamente fundamentada a esse respeito. O Ministério Público não recorre da decisão. Desde o inquérito, Dr. SILVA fora defendido por advogado particular, que renunciou ao patrocínio logo após a prolação da sentença. Intimado pessoalmente, Dr. SILVA manifesta sua irresignação com a decisão, o desejo de apelar e seu interesse em ser assistido pela Defensoria Pública. Os autos são encaminhados à Defensoria Pública para apresentação de razões de apelação. Relacione a(s) tese(s) defensiva(s) principal(is) e subsidiária(s) que podem ser apresentadas em favor de Dr. SILVA, em ordem de prioridade para o acusado.",
+        "criteria": [
+          {
+            "id": "1",
+            "tipo": "pontuacao",
+            "descricao": "TESE 1: O acusado deve ser absolvido. A conduta imputada na denúncia é diferente da que gerou a condenação. Esses novos fatos deveriam ser objeto de aditamento da denúncia, na forma do art. 384, do CPP (mutatio libelli). Dada a impossibilidade de aplicação do art. 384, CPP em segundo grau em recurso exclusivo da defesa (Súmula 453, STF), e sendo mais gravosa ao acusado a medida de anulação da sentença para que outra seja proferida, impõe-se o pedido de absolvição do acusado. Ainda sobre o tema, mas recebendo pontuação melhor, admite-se a impugnação com base no princípio da correlação entre acusação e sentença.",
+            "pontos": null
+          },
+          {
+            "id": "2",
+            "tipo": "pontuacao",
+            "descricao": "TESE 2: O acusado deve ser absolvido. Como tese subsidiária, o candidato deve sustentar a inaplicabilidade do art. 385, CPP, devendo o tribunal absolver o acusado em razão do pedido de absolvição formulado pelo Ministério Público em alegações finais.",
+            "pontos": null
+          },
+          {
+            "id": "3",
+            "tipo": "pontuacao",
+            "descricao": "TESE 3: O processo deve ser anulado para oferecimento de ANPP.",
+            "pontos": null
+          }
+        ],
+        "answer": "Como tese principal, deve ser requerida a absolvição. A conduta imputada na denúncia é diferente daquela que fundamentou a condenação: a denúncia descreveu imperícia consistente na submissão a procedimento cirúrgico arriscado e desnecessário, enquanto a sentença condenou por negligência decorrente do esquecimento de chumaços de gaze. Esses fatos novos deveriam ter sido objeto de aditamento da denúncia, na forma do artigo 384 do CPP, por mutatio libelli. Como é impossível aplicar o artigo 384 do CPP em segundo grau em recurso exclusivo da defesa, conforme a Súmula 453 do STF, e a anulação da sentença para prolação de outra seria mais gravosa ao acusado, deve ser pedida a absolvição. Também é cabível a impugnação com fundamento no princípio da correlação entre acusação e sentença. Subsidiariamente, deve ser requerida a absolvição pela inaplicabilidade do artigo 385 do CPP, em razão do pedido de absolvição formulado pelo Ministério Público nas alegações finais. Ainda subsidiariamente, deve ser requerida a anulação do processo para oferecimento de Acordo de Não Persecução Penal.",
+        "answer_type": "gerada",
+        "subject": "Direito Penal e Direito Processual Penal",
+        "anulada": false,
+        "grupo_protecao": "questao_04",
+        "status": "ok"
+      },
+      {
+        "question_num": 5,
+        "question_type": "questao",
+        "statement": "Raimundo, nascido em 11/08/1985, encontra-se cumprindo pena total de 39 anos de reclusão, por condenações em 3 processos distintos: 1) Processo A: condenado à pena de 04 anos de reclusão, por infração ao artigo 157, caput, do CP, em regime aberto, por fato ocorrido em 15/03/2008, com trânsito em julgado em 15/12/2009. 2) Processo B: condenado às penas de 05 anos de reclusão, por infração ao artigo 33, da lei 11.343/2006 e 02 anos de reclusão, por infração ao artigo 333, do CP, n/f art. 69, do CP, em regime fechado, totalizando uma pena de 07 anos, por fatos ocorridos em 15/07/2008, com trânsito em julgado em 25/11/2009. 3) Processo C: condenado à pena de 28 anos, por infração ao artigo 158, § 3º, do CP (extorsão qualificada pela restrição de liberdade com resultado morte), em regime fechado, por fato ocorrido em 15/12/2019, com trânsito em julgado em 10/06/2021. Raimundo foi preso em flagrante pelo Processo A, em 15/03/2008, e solto no mesmo dia após liberdade provisória. Em 15/07/2008, foi preso em flagrante pelo Processo B. Iniciada a execução da pena privativa de liberdade referente ao Processo B, veio aos autos a condenação referente ao Processo A, tendo o Juiz da Vara de execuções penais unificado as penas em 11 anos de reclusão, no regime fechado. Em 15/08/2011, foi concedida a progressão de regime para o semiaberto com a autorização para saída temporária de visita periódica ao lar. Em 20/10/2011, Raimundo foi considerado evadido, pois não retornou à Unidade prisional após a saída temporária, não apresentando qualquer justificativa, mesmo após tentativas de intimação, sendo expedido mandado de prisão. Em 15/12/2019, Raimundo foi preso em flagrante pelo fato referente ao processo C, bem como foi cumprido o mandado de prisão que havia sido expedido pela Vara de Execuções Penais pelos processos A e B. Com a chegada à Vara de Execuções da condenação referente ao processo C (28 anos), o Juiz unificou as penas totais em 39 anos de reclusão, estabelecendo o regime fechado, determinando que o cálculo para fins de livramento condicional e progressão de regime computasse, respectivamente, o cumprimento integral das penas de 05 anos e 28 anos, bem como 60% (3/5), considerando a reincidência específica do apenado. Os autos foram remetidos à Defensoria Pública. Aponte o(s) pleito(s) cabível(is), em favor de Raimundo, inclusive os subsidiários, e seus fundamentos jurídicos. Resposta justificada. Não redigir peça.",
+        "criteria": [
+          {
+            "id": "1",
+            "tipo": "pontuacao",
+            "descricao": "Processos A e B: requerimento de EXTINÇÃO DA PUNIBILIDADE (artigo 107, IV, CP) em razão da ocorrência da prescrição da pretensão executória, considerando que o artigo 113, do CP deve ser interpretado em conformidade com o artigo 119, do CP e do artigo 76, do CP – a prescrição deve ser regulada pelo que sobejar do tempo após a evasão, em cada uma das condenações, isoladamente, levando-se em consideração que as mais graves se executam primeiro, independentemente da unificação das penas. In casu, a condenação mais grave era a de 05 anos, tendo o apenado cumprido 03 anos, 03 meses e 05 dias (15/07/2008 a 20/10/2011), restando a cumprir pena menor que 02 anos, cujo prazo prescricional é de 04 anos. As duas outras condenações ainda não haviam iniciado o cumprimento, sendo que a condenação de 02 anos possui prazo prescricional de 04 anos e a condenação de 04 anos prazo de 08 anos. Assim, entre a data da evasão em 20/10/2011 e a data da prisão em 15/12/2019 passaram-se mais de 08 anos, verificando-se a prescrição em cada uma das condenações.",
+            "pontos": null
+          },
+          {
+            "id": "2",
+            "tipo": "pontuacao",
+            "descricao": "Processo C: delito cometido em 15/12/2019, antes das alterações da Lei 13.964/2019, que inseriu o artigo 158, § 3º, do CP no rol dos delitos hediondos – irretroatividade de lei penal mais gravosa. Cálculo deve considerar as frações de delitos não hediondos, devendo ser aplicada para fins de livramento condicional a fração de ½ (reincidente) e para fins de progressão de regime 1/6.",
+            "pontos": null
+          },
+          {
+            "id": "3",
+            "tipo": "pontuacao",
+            "descricao": "Tese subsidiária caso não se reconheça a prescrição - cálculo da condenação por tráfico de drogas (05 anos): à época do delito o apenado era primário, não sendo cabível a retroatividade dos efeitos da reincidência. Ainda que não se aceite tal argumento, a fração para fins de livramento condicional deverá ser a de 2/3 considerando a não reincidência específica em delito de natureza hedionda, bem como para fins de progressão de regime ser utilizada a fração de 2/5 (40%), com a aplicação da novatio legis in mellius, conforme tema repetitivo 1084, do STJ, sendo reconhecida a retroatividade do patamar estabelecido no art. 112, V, da LEP (incluído pela Lei n. 13.964/2019), àqueles apenados que, embora tenham cometido crime hediondo ou equiparado sem resultado morte, não sejam reincidentes em delito de natureza semelhante.",
+            "pontos": null
+          }
+        ],
+        "answer": "Quanto aos processos A e B, deve ser requerida a extinção da punibilidade, nos termos do artigo 107, IV, do Código Penal, pela prescrição da pretensão executória. O artigo 113 do Código Penal deve ser interpretado em conformidade com os artigos 119 e 76 do Código Penal, regulando-se a prescrição pelo tempo restante após a evasão, em cada condenação isoladamente, considerando-se que as penas mais graves se executam primeiro, independentemente da unificação. A condenação mais grave era a de cinco anos, tendo Raimundo cumprido três anos, três meses e cinco dias, de 15/07/2008 a 20/10/2011, restando pena menor que dois anos, cujo prazo prescricional é de quatro anos. As condenações de dois e quatro anos ainda não haviam iniciado o cumprimento, com prazos prescricionais de quatro e oito anos, respectivamente. Entre 20/10/2011 e 15/12/2019 transcorreram mais de oito anos, verificando-se a prescrição em cada condenação. Quanto ao processo C, o delito foi cometido em 15/12/2019, antes das alterações da Lei 13.964/2019 que inseriram o artigo 158, §3º, do Código Penal no rol dos delitos hediondos, sendo irretroativa a lei penal mais gravosa. O cálculo deve considerar as frações dos delitos não hediondos, aplicando-se, para o livramento condicional, a fração de metade, por ser reincidente, e, para a progressão de regime, a fração de 1/6. Subsidiariamente, caso não reconhecida a prescrição, quanto à condenação por tráfico de drogas, de cinco anos, deve ser considerado que Raimundo era primário à época do delito, não sendo cabível a retroatividade dos efeitos da reincidência. Ainda que não acolhido esse argumento, para o livramento condicional deve ser aplicada a fração de 2/3, diante da não reincidência específica em delito de natureza hedionda, e, para a progressão de regime, a fração de 2/5, com aplicação da novatio legis in mellius, conforme o Tema Repetitivo 1084 do STJ, reconhecendo-se a retroatividade do patamar do artigo 112, V, da LEP aos condenados por crime hediondo ou equiparado sem resultado morte que não sejam reincidentes em delito de natureza semelhante.",
+        "answer_type": "gerada",
+        "subject": "Direito de Execução Penal",
+        "anulada": false,
+        "grupo_protecao": "questao_05",
+        "status": "ok"
+      }
+    ]
+  }
+}

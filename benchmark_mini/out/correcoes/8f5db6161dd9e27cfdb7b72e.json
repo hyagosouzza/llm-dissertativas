@@ -1,0 +1,15 @@
+{
+  "avaliacoes": [
+    {
+      "id": "2.1",
+      "atendido": true,
+      "justificativa": "A resposta atende ao critério ao afirmar corretamente que se admite o recurso extraordinário quando o parâmetro de controle estadual reproduz norma da Constituição Federal de observância obrigatória."
+    },
+    {
+      "id": "2.2",
+      "atendido": false,
+      "justificativa": "A resposta não atende integralmente ao critério, pois não menciona que somente os legitimados para a propositura da ADI podem interpor recurso, afirmando equivocadamente que a legitimidade do prefeito não assegura a competência para recorrer."
+    }
+  ],
+  "custo": 0.03406
+}

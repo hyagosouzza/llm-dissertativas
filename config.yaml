@@ -1,0 +1,31 @@
+# Configuração do projeto. Chaves ficam em .env (nunca aqui).
+
+paths:
+  entrada_pdfs: data            # somente leitura: uma subpasta por par
+  saida: output                 # pairs.jsonl, extracted/, final/, relatórios
+  pairs_jsonl: output/pairs.jsonl
+  pastas_invalidas_csv: output/pastas_invalidas.csv
+  review_queue_csv: output/review_queue.csv
+
+pairing:
+  max_pdfs_por_pasta: 2
+  max_paginas_por_pdf: 12       # piloto: PDFs com mais de 12 páginas ficam de fora
+
+extraction:
+  prompt_version: extracao_v1
+  prompt_path: prompts/extracao_v1.md
+  max_retries: 2
+  # Modelos do piloto (3 mais baratos da lista, preço prompt+completion por 1M tokens):
+  #   anthropic/claude-haiku-5.5   0.10 + 0.50 = 0.60
+  #   openai/gpt-5.6-luna          0.20 + 1.20 = 1.40
+  #   google/gemini-3.1-flash-lite 0.25 + 1.50 = 1.75
+  models:
+    - anthropic/claude-haiku-5.5
+    - openai/gpt-5.6-luna
+    - google/gemini-3.1-flash-lite
+
+export:
+  hf_repo: hyagosouzza/llm-dissertativas
+  hf_private: true
+  banca_equivalencias: {}       # preenchido à medida que variações aparecerem
+  cargo_equivalencias: {}

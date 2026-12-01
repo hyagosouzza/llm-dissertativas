@@ -1,0 +1,20 @@
+{
+  "avaliacoes": [
+    {
+      "id": "1",
+      "atendido": false,
+      "justificativa": "O candidato não atendeu ao critério, pois não aplicou a regra do artigo 113 c/c artigo 76 do CP para calcular a prescrição pelo restante da pena de 5 anos (tráfico), concluindo erroneamente que esta não estaria prescrita."
+    },
+    {
+      "id": "2",
+      "atendido": true,
+      "justificativa": "O candidato atendeu ao critério ao afirmar a irretroatividade da Lei 13.964/2019 para o crime do Processo C, afastando a hediondez e aplicando corretamente as frações de 1/6 para progressão de regime e 1/2 para livramento condicional."
+    },
+    {
+      "id": "3",
+      "atendido": false,
+      "justificativa": "O candidato não atendeu ao critério, pois deixou de apresentar a tese subsidiária baseada no Tema 1084 do STJ (novatio legis in mellius), que prevê a retroatividade da fração de 40% (art. 112, V, da LEP) para apenados não reincidentes específicos em crimes hediondos."
+    }
+  ],
+  "custo": 0.034522
+}

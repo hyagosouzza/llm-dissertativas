@@ -1,0 +1,40 @@
+{
+  "avaliacoes": [
+    {
+      "id": "a",
+      "atendido": true,
+      "justificativa": "A resposta aponta corretamente a nulidade da sessão plenária por ausência do quesito genérico de absolvição."
+    },
+    {
+      "id": "b",
+      "atendido": false,
+      "justificativa": "A resposta não aborda a tese de decadência do direito de representação da vítima para o crime de lesão corporal leve."
+    },
+    {
+      "id": "c.1",
+      "atendido": true,
+      "justificativa": "A resposta indica corretamente a aplicação da Súmula 444 do STJ para afastar a majoração da pena-base com fundamento em ações penais em curso."
+    },
+    {
+      "id": "c.2",
+      "atendido": false,
+      "justificativa": "A resposta não menciona a causa de diminuição de pena referente ao privilégio (art. 129, § 4º, do CP)."
+    },
+    {
+      "id": "c.3",
+      "atendido": true,
+      "justificativa": "A resposta requer corretamente a aplicação da atenuante da menoridade relativa (art. 65, I, do CP)."
+    },
+    {
+      "id": "d",
+      "atendido": true,
+      "justificativa": "A resposta menciona adequadamente o cabimento da suspensão condicional da pena."
+    },
+    {
+      "id": "e",
+      "atendido": false,
+      "justificativa": "A resposta não requer a extinção da punibilidade em razão do cumprimento integral da pena após a sua eventual redução."
+    }
+  ],
+  "custo": 0.025896
+}

@@ -1,0 +1,35 @@
+{
+  "avaliacoes": [
+    {
+      "id": "1.1",
+      "atendido": false,
+      "justificativa": "O candidato menciona a prescrição da PSC, mas não aborda o não cabimento a menor de 14 anos, a vedação ao trabalho, a perda do caráter pedagógico e a violação aos princípios da intervenção precoce, necessidade e atualidade."
+    },
+    {
+      "id": "1.2",
+      "atendido": false,
+      "justificativa": "O candidato não fundamenta o não cabimento da LA no art. 35, I, do SINASE, deixando de mencionar a incompatibilidade entre o prazo mínimo da LA e o prazo máximo da medida aplicável a adultos."
+    },
+    {
+      "id": "2",
+      "atendido": false,
+      "justificativa": "Embora o candidato aponte a ausência de descumprimento reiterado, ele não menciona que o ofício da direção não substitui o parecer técnico exigido pelo art. 43, § 4º, I, da Lei 12.594/12."
+    },
+    {
+      "id": "3",
+      "atendido": true,
+      "justificativa": "O candidato acerta ao considerar a decisão correta, justificando adequadamente o preenchimento dos requisitos legais do art. 122, I, do ECA."
+    },
+    {
+      "id": "4",
+      "atendido": true,
+      "justificativa": "O candidato identifica corretamente a violação ao princípio da brevidade e a impossibilidade de manter a internação com base apenas na gravidade do ato, em consonância com o art. 42, § 2º, da Lei 12.594/12."
+    },
+    {
+      "id": "5",
+      "atendido": false,
+      "justificativa": "O candidato não aborda a violação à regra do art. 45, § 2º, da Lei 12.594/12, que trata da absorção de atos infracionais praticados anteriormente quando o adolescente é transferido para o cumprimento de medida menos rigorosa."
+    }
+  ],
+  "custo": 0.036876
+}

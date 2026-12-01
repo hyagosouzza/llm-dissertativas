@@ -1,0 +1,15 @@
+{
+  "avaliacoes": [
+    {
+      "id": "2.1",
+      "atendido": false,
+      "justificativa": "O candidato respondeu incorretamente que o município não possui legitimidade ativa, contrariando o entendimento do STF que declarou a inconstitucionalidade da exclusividade do Ministério Público."
+    },
+    {
+      "id": "2.2",
+      "atendido": true,
+      "justificativa": "O candidato explicou corretamente a retroatividade da lei para atos culposos, abordando o Tema 1.199 do STF, a insuficiência da culpa grave mesmo com dano ao erário e a inaplicabilidade apenas para casos com trânsito em julgado."
+    }
+  ],
+  "custo": 0.018906
+}

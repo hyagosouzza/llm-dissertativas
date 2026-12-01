@@ -1,0 +1,30 @@
+{
+  "avaliacoes": [
+    {
+      "id": "2.1",
+      "atendido": true,
+      "justificativa": "O candidato indicou corretamente que a medida judicial cabível é o mandado de segurança."
+    },
+    {
+      "id": "2.2",
+      "atendido": true,
+      "justificativa": "O candidato apresentou acertadamente dois dos elementos estruturais (formatação compatível e pedido liminar com argumentação), falhando no endereçamento (que deveria ser ao STJ) e no pedido adequado (ao requerer genericamente todas as provas admitidas)."
+    },
+    {
+      "id": "2.3",
+      "atendido": true,
+      "justificativa": "O candidato abordou corretamente os quatro aspectos exigidos: cabimento do mandado de segurança, legitimidade ativa, legitimidade passiva e tempestividade."
+    },
+    {
+      "id": "2.4",
+      "atendido": false,
+      "justificativa": "O candidato não mencionou o entendimento do STF quanto ao princípio da intranscendência das sanções, tampouco abordou a autonomia financeira dos poderes."
+    },
+    {
+      "id": "2.5",
+      "atendido": true,
+      "justificativa": "O candidato apresentou argumentação, porém com fundamentação legal e jurisprudencial insuficiente ou parcialmente inconsistente, pois omitiu a tese principal do STF aplicável ao caso e errou a competência jurisdicional."
+    }
+  ],
+  "custo": 0.03763
+}

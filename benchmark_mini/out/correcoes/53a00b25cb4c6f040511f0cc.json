@@ -1,0 +1,20 @@
+{
+  "avaliacoes": [
+    {
+      "id": "2.1",
+      "atendido": true,
+      "justificativa": "O candidato abordou corretamente a qualificação jurídica de apenas uma das medidas, acertando que a redução de alíquota é benefício tributário, mas errando ao classificar o diferimento da mesma forma."
+    },
+    {
+      "id": "2.2",
+      "atendido": false,
+      "justificativa": "O candidato respondeu de forma equivocada, pois as alegações do município não procedem, o diferimento não é renúncia de receita e a redução de alíquota não exige compensação se já considerada na estimativa de receita da LOA."
+    },
+    {
+      "id": "2.3",
+      "atendido": false,
+      "justificativa": "O candidato respondeu de forma equivocada, pois o município não deve ser compensado, já que a concessão de benefício tributário não ofende a repartição de receitas, conforme entendimento do STF."
+    }
+  ],
+  "custo": 0.023696
+}

@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import argparse
 import html
+import os
+from urllib.parse import quote
 import re
 from pathlib import Path
 
@@ -57,11 +59,11 @@ def carregar(cfg: dict) -> dict:
         pdf_espelho = next(p for p in par["pdfs"] if p["papel"] in ("espelho", "prova_e_espelho"))
         espelhos[par["exam_id"]] = palavras(texto_pdf(raiz / pdf_espelho["path"]))
         for m in modelos:
-            c = _caminho_cache(saida, m, par["exam_id"])
+            c = _caminho_cache(Path(cfg["paths"].get("cache_raiz", saida)), m, par["exam_id"])
             registros[(m, par["exam_id"])] = (
                 _ler_cache(c) if _cache_valido(c, m, versao, shas, par["prova_sha256"]) else None
             )
-    return {"pares": pares, "modelos": modelos, "espelhos": espelhos, "registros": registros, "raiz": raiz}
+    return {"pares": pares, "modelos": modelos, "espelhos": espelhos, "registros": registros, "raiz": raiz, "saida": saida}
 
 
 def _questoes(dados: dict, par: dict) -> dict[tuple[str, int | None], dict]:
@@ -144,7 +146,7 @@ def _html(ctx: dict, met: dict[str, dict], disc: list[dict]) -> str:
              "details{margin:4px 0}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;font-size:13px}")
     L.append("</style></head><body>")
     L.append("<h1>Comparação de modelos: piloto</h1>")
-    L.append("<p>Gerado a partir de <code>output/extracted</code>. Só entram caches válidos. "
+    L.append("<p>O relatório usa as extrações em cache desta amostra. "
              "A latência é <b>n/d</b> quando o cache foi gravado antes da medição.</p>")
 
     L.append("<h2>Métricas por modelo</h2><table><tr><th>Métrica</th>")
@@ -189,7 +191,7 @@ def _html(ctx: dict, met: dict[str, dict], disc: list[dict]) -> str:
     for p in ctx["pares"]:
         L.append(f"<h2>Prova {e(p['exam_id'])}</h2><p>PDFs originais: ")
         for pdf in p["pdfs"]:
-            href = e("../data/" + pdf["path"])
+            href = e(quote(Path(os.path.relpath(ctx["raiz"] / pdf["path"], ctx["saida"])).as_posix()))
             L.append(f"<a href='{href}'>{e(pdf['papel'])} ({pdf['paginas']} págs)</a> &nbsp; ")
         L.append("</p>")
 
@@ -257,6 +259,10 @@ def main() -> None:
     ap.add_argument("--config", default="config.yaml")
     args = ap.parse_args()
     cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    gerar_relatorio(cfg)
+
+
+def gerar_relatorio(cfg: dict) -> None:
     ctx = carregar(cfg)
     met = metricas(ctx)
     disc = _discordancias(ctx)

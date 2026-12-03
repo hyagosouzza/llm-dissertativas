@@ -99,18 +99,22 @@ def main() -> None:
     args = ap.parse_args()
 
     cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    executar(cfg, args.modelos, args.limite)
+
+
+def executar(cfg: dict, modelos=None, limite=None) -> dict:
     ext = cfg["extraction"]
     saida = Path(cfg["paths"]["saida"])
+    cache_raiz = Path(cfg["paths"].get("cache_raiz", saida))
     raiz = Path(cfg["paths"]["entrada_pdfs"]).resolve()
-    modelos = args.modelos or ext["models"]
+    modelos = modelos or ext["models"]
     versao = ext["prompt_version"]
     prompt = Path(ext["prompt_path"]).read_text(encoding="utf-8")
 
     pares_todos = [json.loads(l) for l in Path(cfg["paths"]["pairs_jsonl"]).read_text(encoding="utf-8").splitlines() if l.strip()]
-    pares = pares_todos[: args.limite] if args.limite else pares_todos
+    pares = pares_todos[:limite]
 
-    client = build_client()
-    verificar_modelos(client, modelos)
+    client = None
 
     falhas: list[dict] = []
     resumo = {"ok": 0, "cache": 0, "falha_schema": 0, "falha_api": 0,
@@ -120,11 +124,14 @@ def main() -> None:
         for par in pares:
             shas = [p["sha256"] for p in par["pdfs"]]
             prova_sha = par["prova_sha256"]
-            cache = _caminho_cache(saida, modelo, par["exam_id"])
+            cache = _caminho_cache(cache_raiz, modelo, par["exam_id"])
             if _cache_valido(cache, modelo, versao, shas, prova_sha):
                 resumo["cache"] += 1
                 print(f"[cache] {modelo} {par['exam_id']}")
                 continue
+            if client is None:
+                client = build_client()
+                verificar_modelos(client, modelos)
             pdfs = [raiz / p["path"] for p in par["pdfs"]]
             papeis = [p["papel"] for p in par["pdfs"]]
             t0 = time.monotonic()
@@ -184,7 +191,7 @@ def main() -> None:
     for modelo in modelos_fila:
         for par in pares_todos:
             shas = [p["sha256"] for p in par["pdfs"]]
-            cache = _caminho_cache(saida, modelo, par["exam_id"])
+            cache = _caminho_cache(cache_raiz, modelo, par["exam_id"])
             if _cache_valido(cache, modelo, versao, shas, par["prova_sha256"]):
                 fila += _fila_do_cache(cache, modelo, par["exam_id"])
 
@@ -203,6 +210,7 @@ def main() -> None:
     print(f"falhas de schema: {resumo['falha_schema']}  falhas de API: {resumo['falha_api']}")
     print(f"custo total desta execução (inclui tentativas falhas): {total_custo:.6f}")
     print(f"fila de revisão: {len(fila)} linhas em {queue}")
+    return resumo
 
 
 if __name__ == "__main__":

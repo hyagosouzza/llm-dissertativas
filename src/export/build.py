@@ -147,13 +147,17 @@ def main() -> None:
     ap.add_argument("--modelo", required=True)
     args = ap.parse_args()
     cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    exportar(cfg, args.modelo)
+
+
+def exportar(cfg: dict, modelo: str) -> None:
     exp = cfg["export"]
     versao = cfg["extraction"]["prompt_version"]
     saida = Path(cfg["paths"]["saida"])
-    pasta = saida / "extracted" / args.modelo.replace("/", "__")
+    pasta = Path(cfg["paths"].get("cache_raiz", saida)) / "extracted" / modelo.replace("/", "__")
     final = saida / "final"
     final.mkdir(parents=True, exist_ok=True)
-    slug = args.modelo.replace("/", "__")
+    slug = modelo.replace("/", "__")
     pares = _carregar_pares(Path(cfg["paths"]["pairs_jsonl"]))
 
     linhas: list[dict] = []
@@ -164,7 +168,7 @@ def main() -> None:
             print(f"[ignorado] cache ilegível: {arq.name}")
             ignorados += 1
             continue
-        if not _cache_confere(dados, args.modelo, versao, pares.get(arq.stem)):
+        if not _cache_confere(dados, modelo, versao, pares.get(arq.stem)):
             ignorados += 1  # outra versão, outro modelo, par removido ou PDFs alterados
             continue
         linhas += _linhas_de(dados, exp.get("banca_equivalencias"), exp.get("cargo_equivalencias"))
@@ -197,7 +201,7 @@ def main() -> None:
     df_csv = df.copy()
     df_csv["criteria"] = df_csv["criteria"].map(lambda c: json.dumps(c, ensure_ascii=False))
     metadados = {
-        "modelo": args.modelo,
+        "modelo": modelo,
         "prompt_version": versao,
         "linhas": len(df),
         "caches_ignorados": ignorados,
